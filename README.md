@@ -1,4 +1,5 @@
 # Customer Churn Prediction & Retention Intelligence
+<img width="1908" height="912" alt="churn1" src="https://github.com/user-attachments/assets/7e8de2f1-6e1c-478f-9702-f51c1dca2d23" />  <img width="1911" height="912" alt="churn4" src="https://github.com/user-attachments/assets/e9ddf403-6ee8-4c94-b211-3eb6b80acf35" />
 
 ## Overview
 
