@@ -218,12 +218,6 @@ Ensure the dataset and saved model artifact are available in their expected loca
 - [ ] GitHub publication
 - [ ] Public deployment
 
-## Future Improvements
-
-- Deploy the application to a cloud hosting platform.
-- Add customer retention recommendations.
-- Develop interactive analytics and churn dashboards.
-- Improve model evaluation using additional unseen customer data.
 
 ---
 
